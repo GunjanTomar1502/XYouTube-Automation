@@ -142,7 +142,7 @@ public class TestCases extends ExcelDataProvider { // Lets us read the data
         public void startBrowser() {
                 System.setProperty("java.util.logging.config.file", "logging.properties");
 
-                // NOT NEEDED FOR SELENIUM MANAGER
+                // NOT NEEDED FOR SELENIUM MANAGER 
                 // WebDriverManager.chromedriver().timeout(30).setup();
 
                 ChromeOptions options = new ChromeOptions();
